@@ -1,0 +1,220 @@
+2026-04-19 15:58:40,903 INFO banking.customer Created customer C001
+2026-04-19 15:58:40,903 INFO banking.customer Customer C001 added to store
+2026-04-19 15:58:40,904 INFO banking.customer Customer C001 added account A100
+2026-04-19 15:58:40,906 INFO banking.customer Created customer C001
+2026-04-19 15:58:40,906 INFO banking.customer Customer C001 added to store
+2026-04-19 15:58:40,908 INFO banking.customer Created customer C001
+2026-04-19 15:58:40,908 INFO banking.customer Customer C001 added to store
+2026-04-19 15:58:40,908 INFO banking.customer Customer C001 removed from store
+2026-04-19 15:58:40,912 INFO banking.customer Created customer C001
+2026-04-19 15:58:40,912 INFO banking.customer Customer C001 added to store
+2026-04-19 15:58:40,913 INFO banking.customer Customer C001 added account A201
+2026-04-19 15:58:40,913 INFO banking.customer Customer C001 added account A202
+2026-04-19 15:58:40,916 INFO banking.customer Created customer C001
+2026-04-19 15:58:40,917 INFO banking.customer Customer C001 added to store
+2026-04-19 15:58:40,917 INFO banking.customer Customer C001 added account A301
+2026-04-19 15:58:40,918 INFO banking.customer Created customer C001
+2026-04-19 15:58:40,919 INFO banking.customer Customer C001 added account A001
+2026-04-19 15:58:40,919 INFO banking.customer Created customer C002
+2026-04-19 15:58:40,919 INFO banking.customer Customer C002 updated details
+2026-04-19 15:58:40,920 INFO banking.customer Created customer C003
+2026-04-19 15:58:40,921 INFO banking.customer Created customer C010
+2026-04-19 15:58:40,922 INFO banking.customer Created customer C020
+2026-04-19 16:00:13,062 INFO banking.customer Created customer C001
+2026-04-19 16:00:13,062 INFO banking.customer Customer C001 added to store
+2026-04-19 16:00:13,063 INFO banking.customer Customer C001 added account A100
+2026-04-19 16:00:13,064 INFO banking.customer Created customer C001
+2026-04-19 16:00:13,065 INFO banking.customer Customer C001 added to store
+2026-04-19 16:00:13,067 INFO banking.customer Created customer C001
+2026-04-19 16:00:13,067 INFO banking.customer Customer C001 added to store
+2026-04-19 16:00:13,068 INFO banking.customer Customer C001 removed from store
+2026-04-19 16:00:13,071 INFO banking.customer Created customer C001
+2026-04-19 16:00:13,071 INFO banking.customer Customer C001 added to store
+2026-04-19 16:00:13,072 INFO banking.customer Customer C001 added account A201
+2026-04-19 16:00:13,072 INFO banking.customer Customer C001 added account A202
+2026-04-19 16:00:13,075 INFO banking.customer Created customer C001
+2026-04-19 16:00:13,076 INFO banking.customer Customer C001 added to store
+2026-04-19 16:00:13,076 INFO banking.customer Customer C001 added account A301
+2026-04-19 16:00:13,078 INFO banking.customer Created customer C001
+2026-04-19 16:00:13,078 INFO banking.customer Customer C001 added account A001
+2026-04-19 16:00:13,079 INFO banking.customer Created customer C002
+2026-04-19 16:00:13,079 INFO banking.customer Customer C002 updated details
+2026-04-19 16:00:13,080 INFO banking.customer Created customer C003
+2026-04-19 16:00:13,081 INFO banking.customer Created customer C010
+2026-04-19 16:00:13,082 INFO banking.customer Created customer C020
+2026-04-19 16:02:03,959 INFO banking.customer Created customer C001
+2026-04-19 16:02:03,960 INFO banking.customer Customer C001 added to store
+2026-04-19 16:02:03,962 INFO banking.customer Customer C001 added account A100
+2026-04-19 16:02:03,966 INFO banking.customer Created customer C001
+2026-04-19 16:02:03,967 INFO banking.customer Customer C001 added to store
+2026-04-19 16:02:03,971 INFO banking.customer Created customer C001
+2026-04-19 16:02:03,971 INFO banking.customer Customer C001 added to store
+2026-04-19 16:02:03,972 INFO banking.customer Customer C001 removed from store
+2026-04-19 16:02:03,976 INFO banking.customer Created customer C001
+2026-04-19 16:02:03,976 INFO banking.customer Customer C001 added to store
+2026-04-19 16:02:03,977 INFO banking.customer Customer C001 added account A201
+2026-04-19 16:02:03,977 INFO banking.customer Customer C001 added account A202
+2026-04-19 16:02:03,980 INFO banking.customer Created customer C001
+2026-04-19 16:02:03,981 INFO banking.customer Customer C001 added to store
+2026-04-19 16:02:03,981 INFO banking.customer Customer C001 added account A301
+2026-04-19 16:02:03,983 INFO banking.customer Created customer C001
+2026-04-19 16:02:03,984 INFO banking.customer Customer C001 added account A001
+2026-04-19 16:02:03,985 INFO banking.customer Created customer C002
+2026-04-19 16:02:03,985 INFO banking.customer Customer C002 updated details
+2026-04-19 16:02:03,986 INFO banking.customer Created customer C003
+2026-04-19 16:02:03,988 INFO banking.customer Created customer C010
+2026-04-19 16:02:03,989 INFO banking.customer Created customer C020
+2026-04-19 16:30:19,940 INFO banking.customer Created customer C001
+2026-04-19 16:30:19,942 INFO banking.customer Customer C001 added to store
+2026-04-19 16:30:19,945 INFO banking.customer Customer C001 added account A100
+2026-04-19 16:30:19,958 INFO banking.customer Created customer C001
+2026-04-19 16:30:19,958 INFO banking.customer Customer C001 added to store
+2026-04-19 16:30:19,964 INFO banking.customer Created customer C001
+2026-04-19 16:30:19,967 INFO banking.customer Customer C001 added to store
+2026-04-19 16:30:19,968 INFO banking.customer Customer C001 removed from store
+2026-04-19 16:30:19,977 INFO banking.customer Created customer C001
+2026-04-19 16:30:19,978 INFO banking.customer Customer C001 added to store
+2026-04-19 16:30:19,980 INFO banking.customer Customer C001 added account A201
+2026-04-19 16:30:19,981 INFO banking.customer Customer C001 added account A202
+2026-04-19 16:30:19,984 INFO banking.customer Created customer C001
+2026-04-19 16:30:19,985 INFO banking.customer Customer C001 added to store
+2026-04-19 16:30:19,986 INFO banking.customer Customer C001 added account A301
+2026-04-19 16:30:19,989 INFO banking.customer Created customer C001
+2026-04-19 16:30:19,991 INFO banking.customer Customer C001 added account A001
+2026-04-19 16:30:19,992 INFO banking.customer Created customer C002
+2026-04-19 16:30:19,992 INFO banking.customer Customer C002 updated details
+2026-04-19 16:30:19,995 INFO banking.customer Created customer C003
+2026-04-19 16:30:19,998 INFO banking.customer Created customer C010
+2026-04-19 16:30:20,000 INFO banking.customer Created customer C020
+2026-04-19 16:31:12,816 INFO banking.customer Created customer C001
+2026-04-19 16:31:12,817 INFO banking.customer Customer C001 added to store
+2026-04-19 16:31:12,822 INFO banking.customer Customer C001 added account A100
+2026-04-19 16:31:12,828 INFO banking.customer Created customer C001
+2026-04-19 16:31:12,832 INFO banking.customer Customer C001 added to store
+2026-04-19 16:31:12,845 INFO banking.customer Created customer C001
+2026-04-19 16:31:12,846 INFO banking.customer Customer C001 added to store
+2026-04-19 16:31:12,847 INFO banking.customer Customer C001 removed from store
+2026-04-19 16:31:12,859 INFO banking.customer Created customer C001
+2026-04-19 16:31:12,860 INFO banking.customer Customer C001 added to store
+2026-04-19 16:31:12,862 INFO banking.customer Customer C001 added account A201
+2026-04-19 16:31:12,862 INFO banking.customer Customer C001 added account A202
+2026-04-19 16:31:12,868 INFO banking.customer Created customer C001
+2026-04-19 16:31:12,870 INFO banking.customer Customer C001 added to store
+2026-04-19 16:31:12,870 INFO banking.customer Customer C001 added account A301
+2026-04-19 16:31:12,872 INFO banking.customer Created customer C001
+2026-04-19 16:31:12,874 INFO banking.customer Customer C001 added account A001
+2026-04-19 16:31:12,878 INFO banking.customer Created customer C002
+2026-04-19 16:31:12,878 INFO banking.customer Customer C002 updated details
+2026-04-19 16:31:12,879 INFO banking.customer Created customer C003
+2026-04-19 16:31:12,881 INFO banking.customer Created customer C010
+2026-04-19 16:31:12,883 INFO banking.customer Created customer C020
+2026-04-19 16:31:45,803 INFO banking.customer Created customer C001
+2026-04-19 16:31:45,805 INFO banking.customer Customer C001 added to store
+2026-04-19 16:31:45,807 INFO banking.customer Customer C001 added account A100
+2026-04-19 16:31:45,811 INFO banking.customer Created customer C001
+2026-04-19 16:31:45,811 INFO banking.customer Customer C001 added to store
+2026-04-19 16:31:45,816 INFO banking.customer Created customer C001
+2026-04-19 16:31:45,816 INFO banking.customer Customer C001 added to store
+2026-04-19 16:31:45,817 INFO banking.customer Customer C001 removed from store
+2026-04-19 16:31:45,824 INFO banking.customer Created customer C001
+2026-04-19 16:31:45,825 INFO banking.customer Customer C001 added to store
+2026-04-19 16:31:45,826 INFO banking.customer Customer C001 added account A201
+2026-04-19 16:31:45,828 INFO banking.customer Customer C001 added account A202
+2026-04-19 16:31:45,834 INFO banking.customer Created customer C001
+2026-04-19 16:31:45,835 INFO banking.customer Customer C001 added to store
+2026-04-19 16:31:45,837 INFO banking.customer Customer C001 added account A301
+2026-04-19 16:31:45,841 INFO banking.customer Created customer C001
+2026-04-19 16:31:45,843 INFO banking.customer Customer C001 added account A001
+2026-04-19 16:31:45,847 INFO banking.customer Created customer C002
+2026-04-19 16:31:45,852 INFO banking.customer Customer C002 updated details
+2026-04-19 16:31:45,858 INFO banking.customer Created customer C003
+2026-04-19 16:31:45,865 INFO banking.customer Created customer C010
+2026-04-19 16:31:45,868 INFO banking.customer Created customer C020
+2026-04-19 16:33:30,590 INFO banking.customer Created customer C001
+2026-04-19 16:33:30,593 INFO banking.customer Customer C001 added to store
+2026-04-19 16:33:30,595 INFO banking.customer Customer C001 added account <bound method Account.account_number of <src.model.savings_account.SavingsAccount object at 0x754d8b48a8a0>>
+2026-04-19 16:33:30,615 INFO banking.customer Created customer C001
+2026-04-19 16:33:30,616 INFO banking.customer Customer C001 added to store
+2026-04-19 16:33:30,621 INFO banking.customer Created customer C001
+2026-04-19 16:33:30,622 INFO banking.customer Customer C001 added to store
+2026-04-19 16:33:30,622 INFO banking.customer Customer C001 removed from store
+2026-04-19 16:33:30,629 INFO banking.customer Created customer C001
+2026-04-19 16:33:30,629 INFO banking.customer Customer C001 added to store
+2026-04-19 16:33:30,630 INFO banking.customer Customer C001 added account <bound method Account.account_number of <src.model.current_account.CurrentAccount object at 0x754d8b48b4a0>>
+2026-04-19 16:33:30,630 INFO banking.customer Customer C001 added account <bound method Account.account_number of <src.model.savings_account.SavingsAccount object at 0x754d8b489c40>>
+2026-04-19 16:33:30,645 INFO banking.customer Created customer C001
+2026-04-19 16:33:30,645 INFO banking.customer Customer C001 added to store
+2026-04-19 16:33:30,646 INFO banking.customer Customer C001 added account <bound method Account.account_number of <src.model.current_account.CurrentAccount object at 0x754d8b48b470>>
+2026-04-19 16:33:30,659 INFO banking.customer Created customer C001
+2026-04-19 16:33:30,660 INFO banking.customer Customer C001 added account <bound method Account.account_number of <src.model.account.Account object at 0x754d8b510680>>
+2026-04-19 16:33:30,666 INFO banking.customer Created customer C002
+2026-04-19 16:33:30,667 INFO banking.customer Customer C002 updated details
+2026-04-19 16:33:30,669 INFO banking.customer Created customer C003
+2026-04-19 16:33:30,671 INFO banking.customer Created customer C010
+2026-04-19 16:33:30,673 INFO banking.customer Created customer C020
+2026-04-19 16:34:21,985 INFO banking.customer Created customer C001
+2026-04-19 16:34:21,986 INFO banking.customer Customer C001 added to store
+2026-04-19 16:34:21,989 INFO banking.customer Customer C001 added account A100
+2026-04-19 16:34:21,994 INFO banking.customer Created customer C001
+2026-04-19 16:34:21,995 INFO banking.customer Customer C001 added to store
+2026-04-19 16:34:22,001 INFO banking.customer Created customer C001
+2026-04-19 16:34:22,002 INFO banking.customer Customer C001 added to store
+2026-04-19 16:34:22,002 INFO banking.customer Customer C001 removed from store
+2026-04-19 16:34:22,012 INFO banking.customer Created customer C001
+2026-04-19 16:34:22,014 INFO banking.customer Customer C001 added to store
+2026-04-19 16:34:22,016 INFO banking.customer Customer C001 added account A201
+2026-04-19 16:34:22,019 INFO banking.customer Customer C001 added account A202
+2026-04-19 16:34:22,029 INFO banking.customer Created customer C001
+2026-04-19 16:34:22,031 INFO banking.customer Customer C001 added to store
+2026-04-19 16:34:22,033 INFO banking.customer Customer C001 added account A301
+2026-04-19 16:34:22,039 INFO banking.customer Created customer C001
+2026-04-19 16:34:22,041 INFO banking.customer Customer C001 added account A001
+2026-04-19 16:34:22,045 INFO banking.customer Created customer C002
+2026-04-19 16:34:22,046 INFO banking.customer Customer C002 updated details
+2026-04-19 16:34:22,048 INFO banking.customer Created customer C003
+2026-04-19 16:34:22,051 INFO banking.customer Created customer C010
+2026-04-19 16:34:22,053 INFO banking.customer Created customer C020
+2026-04-19 16:35:59,988 INFO banking.customer Created customer C001
+2026-04-19 16:35:59,989 INFO banking.customer Customer C001 added to store
+2026-04-19 16:35:59,991 INFO banking.customer Customer C001 added account A100
+2026-04-19 16:35:59,998 INFO banking.customer Created customer C001
+2026-04-19 16:36:00,000 INFO banking.customer Customer C001 added to store
+2026-04-19 16:36:00,009 INFO banking.customer Created customer C001
+2026-04-19 16:36:00,012 INFO banking.customer Customer C001 added to store
+2026-04-19 16:36:00,015 INFO banking.customer Customer C001 removed from store
+2026-04-19 16:36:00,026 INFO banking.customer Created customer C001
+2026-04-19 16:36:00,027 INFO banking.customer Customer C001 added to store
+2026-04-19 16:36:00,029 INFO banking.customer Customer C001 added account A201
+2026-04-19 16:36:00,031 INFO banking.customer Customer C001 added account A202
+2026-04-19 16:36:00,038 INFO banking.customer Created customer C001
+2026-04-19 16:36:00,039 INFO banking.customer Customer C001 added to store
+2026-04-19 16:36:00,041 INFO banking.customer Customer C001 added account A301
+2026-04-19 16:36:00,045 INFO banking.customer Created customer C001
+2026-04-19 16:36:00,045 INFO banking.customer Customer C001 added account A001
+2026-04-19 16:36:00,047 INFO banking.customer Created customer C002
+2026-04-19 16:36:00,047 INFO banking.customer Customer C002 updated details
+2026-04-19 16:36:00,052 INFO banking.customer Created customer C003
+2026-04-19 16:36:00,054 INFO banking.customer Created customer C010
+2026-04-19 16:36:00,056 INFO banking.customer Created customer C020
+2026-04-19 16:37:45,498 INFO banking.customer Created customer C001
+2026-04-19 16:37:45,499 INFO banking.customer Customer C001 added to store
+2026-04-19 16:37:45,502 INFO banking.customer Customer C001 added account A100
+2026-04-19 16:37:45,507 INFO banking.customer Created customer C001
+2026-04-19 16:37:45,509 INFO banking.customer Customer C001 added to store
+2026-04-19 16:37:45,515 INFO banking.customer Created customer C001
+2026-04-19 16:37:45,516 INFO banking.customer Customer C001 added to store
+2026-04-19 16:37:45,518 INFO banking.customer Customer C001 removed from store
+2026-04-19 16:37:45,524 INFO banking.customer Created customer C001
+2026-04-19 16:37:45,527 INFO banking.customer Customer C001 added to store
+2026-04-19 16:37:45,528 INFO banking.customer Customer C001 added account A201
+2026-04-19 16:37:45,528 INFO banking.customer Customer C001 added account A202
+2026-04-19 16:37:45,532 INFO banking.customer Created customer C001
+2026-04-19 16:37:45,533 INFO banking.customer Customer C001 added to store
+2026-04-19 16:37:45,533 INFO banking.customer Customer C001 added account A301
+2026-04-19 16:37:45,535 INFO banking.customer Created customer C001
+2026-04-19 16:37:45,536 INFO banking.customer Customer C001 added account A001
+2026-04-19 16:37:45,537 INFO banking.customer Created customer C002
+2026-04-19 16:37:45,538 INFO banking.customer Customer C002 updated details
+2026-04-19 16:37:45,539 INFO banking.customer Created customer C003
+2026-04-19 16:37:45,542 INFO banking.customer Created customer C010
+2026-04-19 16:37:45,544 INFO banking.customer Created customer C020

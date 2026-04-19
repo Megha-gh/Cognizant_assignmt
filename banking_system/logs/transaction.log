@@ -1,0 +1,126 @@
+2026-04-19 15:58:40,914 INFO banking.transaction Created transaction 30.00 from A201 to A202
+2026-04-19 15:58:40,914 INFO banking.transaction Withdrew 30.00 from account A201
+2026-04-19 15:58:40,914 INFO banking.transaction Deposited 30.00 to account A202
+2026-04-19 15:58:40,914 INFO banking.transaction Transaction recorded for transaction at 2026-04-19 15:58:40.914165
+2026-04-19 15:58:40,972 INFO banking.transaction Created transaction 30.00 from A001 to A002
+2026-04-19 15:58:40,972 INFO banking.transaction Withdrew 30.00 from account A001
+2026-04-19 15:58:40,973 INFO banking.transaction Deposited 30.00 to account A002
+2026-04-19 15:58:40,974 INFO banking.transaction Created transaction 50.00 from A003 to A003
+2026-04-19 15:58:40,974 WARNING banking.transaction Insufficient funds for account A003
+2026-04-19 15:58:40,979 INFO banking.transaction Created transaction 20.00 from A004 to A005
+2026-04-19 15:58:40,979 INFO banking.transaction Created direct debit transaction 20.00 from A004 to A005 on 2026-12-31
+2026-04-19 15:58:40,980 INFO banking.transaction Created transaction 10.00 from A006 to A007
+2026-04-19 15:58:40,980 INFO banking.transaction Created external transaction 10.00 from A006 to A007 via branch City Branch
+2026-04-19 16:00:13,073 INFO banking.transaction Created transaction 30.00 from A201 to A202
+2026-04-19 16:00:13,073 INFO banking.transaction Withdrew 30.00 from account A201
+2026-04-19 16:00:13,073 INFO banking.transaction Deposited 30.00 to account A202
+2026-04-19 16:00:13,073 INFO banking.transaction Transaction recorded for transaction at 2026-04-19 16:00:13.073005
+2026-04-19 16:00:13,086 INFO banking.transaction Created transaction 30.00 from A001 to A002
+2026-04-19 16:00:13,086 INFO banking.transaction Withdrew 30.00 from account A001
+2026-04-19 16:00:13,086 INFO banking.transaction Deposited 30.00 to account A002
+2026-04-19 16:00:13,087 INFO banking.transaction Created transaction 50.00 from A003 to A003
+2026-04-19 16:00:13,088 WARNING banking.transaction Insufficient funds for account A003
+2026-04-19 16:00:13,089 INFO banking.transaction Created transaction 20.00 from A004 to A005
+2026-04-19 16:00:13,089 INFO banking.transaction Created direct debit transaction 20.00 from A004 to A005 on 2026-12-31
+2026-04-19 16:00:13,090 INFO banking.transaction Created transaction 10.00 from A006 to A007
+2026-04-19 16:00:13,091 INFO banking.transaction Created external transaction 10.00 from A006 to A007 via branch City Branch
+2026-04-19 16:02:03,978 INFO banking.transaction Created transaction 30.00 from A201 to A202
+2026-04-19 16:02:03,978 INFO banking.transaction Withdrew 30.00 from account A201
+2026-04-19 16:02:03,978 INFO banking.transaction Deposited 30.00 to account A202
+2026-04-19 16:02:03,978 INFO banking.transaction Transaction recorded for transaction at 2026-04-19 16:02:03.978164
+2026-04-19 16:02:03,994 INFO banking.transaction Created transaction 30.00 from A001 to A002
+2026-04-19 16:02:03,994 INFO banking.transaction Withdrew 30.00 from account A001
+2026-04-19 16:02:03,995 INFO banking.transaction Deposited 30.00 to account A002
+2026-04-19 16:02:03,996 INFO banking.transaction Created transaction 50.00 from A003 to A003
+2026-04-19 16:02:03,996 WARNING banking.transaction Insufficient funds for account A003
+2026-04-19 16:02:03,998 INFO banking.transaction Created transaction 20.00 from A004 to A005
+2026-04-19 16:02:03,998 INFO banking.transaction Created direct debit transaction 20.00 from A004 to A005 on 2026-12-31
+2026-04-19 16:02:04,000 INFO banking.transaction Created transaction 10.00 from A006 to A007
+2026-04-19 16:02:04,000 INFO banking.transaction Created external transaction 10.00 from A006 to A007 via branch City Branch
+2026-04-19 16:30:19,981 INFO banking.transaction Created transaction 30.00 from A201 to A202
+2026-04-19 16:30:19,981 INFO banking.transaction Withdrew 30.00 from account A201
+2026-04-19 16:30:19,982 INFO banking.transaction Deposited 30.00 to account A202
+2026-04-19 16:30:19,982 INFO banking.transaction Transaction recorded for transaction at 2026-04-19 16:30:19.981664
+2026-04-19 16:30:20,007 INFO banking.transaction Created transaction 30.00 from A001 to A002
+2026-04-19 16:30:20,008 INFO banking.transaction Withdrew 30.00 from account A001
+2026-04-19 16:30:20,010 INFO banking.transaction Deposited 30.00 to account A002
+2026-04-19 16:30:20,012 INFO banking.transaction Created transaction 50.00 from A003 to A003
+2026-04-19 16:30:20,013 WARNING banking.transaction Insufficient funds for account A003
+2026-04-19 16:30:20,016 INFO banking.transaction Created transaction 20.00 from A004 to A005
+2026-04-19 16:30:20,016 INFO banking.transaction Created direct debit transaction 20.00 from A004 to A005 on 2026-12-31
+2026-04-19 16:30:20,018 INFO banking.transaction Created transaction 10.00 from A006 to A007
+2026-04-19 16:30:20,018 INFO banking.transaction Created external transaction 10.00 from A006 to A007 via branch City Branch
+2026-04-19 16:31:12,863 INFO banking.transaction Created transaction 30.00 from A201 to A202
+2026-04-19 16:31:12,863 INFO banking.transaction Withdrew 30.00 from account A201
+2026-04-19 16:31:12,863 INFO banking.transaction Deposited 30.00 to account A202
+2026-04-19 16:31:12,863 INFO banking.transaction Transaction recorded for transaction at 2026-04-19 16:31:12.863271
+2026-04-19 16:31:12,896 INFO banking.transaction Created transaction 30.00 from A001 to A002
+2026-04-19 16:31:12,897 INFO banking.transaction Withdrew 30.00 from account A001
+2026-04-19 16:31:12,898 INFO banking.transaction Deposited 30.00 to account A002
+2026-04-19 16:31:12,903 INFO banking.transaction Created transaction 50.00 from A003 to A003
+2026-04-19 16:31:12,903 WARNING banking.transaction Insufficient funds for account A003
+2026-04-19 16:31:12,906 INFO banking.transaction Created transaction 20.00 from A004 to A005
+2026-04-19 16:31:12,906 INFO banking.transaction Created direct debit transaction 20.00 from A004 to A005 on 2026-12-31
+2026-04-19 16:31:12,908 INFO banking.transaction Created transaction 10.00 from A006 to A007
+2026-04-19 16:31:12,909 INFO banking.transaction Created external transaction 10.00 from A006 to A007 via branch City Branch
+2026-04-19 16:31:45,828 INFO banking.transaction Created transaction 30.00 from A201 to A202
+2026-04-19 16:31:45,828 INFO banking.transaction Withdrew 30.00 from account A201
+2026-04-19 16:31:45,828 INFO banking.transaction Deposited 30.00 to account A202
+2026-04-19 16:31:45,828 INFO banking.transaction Transaction recorded for transaction at 2026-04-19 16:31:45.828571
+2026-04-19 16:31:45,877 INFO banking.transaction Created transaction 30.00 from A001 to A002
+2026-04-19 16:31:45,878 INFO banking.transaction Withdrew 30.00 from account A001
+2026-04-19 16:31:45,878 INFO banking.transaction Deposited 30.00 to account A002
+2026-04-19 16:31:45,884 INFO banking.transaction Created transaction 50.00 from A003 to A003
+2026-04-19 16:31:45,885 WARNING banking.transaction Insufficient funds for account A003
+2026-04-19 16:31:45,890 INFO banking.transaction Created transaction 20.00 from A004 to A005
+2026-04-19 16:31:45,891 INFO banking.transaction Created direct debit transaction 20.00 from A004 to A005 on 2026-12-31
+2026-04-19 16:31:45,896 INFO banking.transaction Created transaction 10.00 from A006 to A007
+2026-04-19 16:31:45,896 INFO banking.transaction Created external transaction 10.00 from A006 to A007 via branch City Branch
+2026-04-19 16:33:30,680 INFO banking.transaction Created transaction 30.00 from <bound method Account.account_number of <src.model.current_account.CurrentAccount object at 0x754d8b510d10>> to <bound method Account.account_number of <src.model.account.Account object at 0x754d8b510bf0>>
+2026-04-19 16:33:30,680 INFO banking.transaction Withdrew 30.00 from account <bound method Account.account_number of <src.model.current_account.CurrentAccount object at 0x754d8b510d10>>
+2026-04-19 16:33:30,680 INFO banking.transaction Deposited 30.00 to account <bound method Account.account_number of <src.model.account.Account object at 0x754d8b510bf0>>
+2026-04-19 16:33:30,683 INFO banking.transaction Created transaction 50.00 from <bound method Account.account_number of <src.model.account.Account object at 0x754d8b511100>> to <bound method Account.account_number of <src.model.account.Account object at 0x754d8b511100>>
+2026-04-19 16:33:30,683 WARNING banking.transaction Insufficient funds for account <bound method Account.account_number of <src.model.account.Account object at 0x754d8b511100>>
+2026-04-19 16:33:30,686 INFO banking.transaction Created transaction 20.00 from <bound method Account.account_number of <src.model.account.Account object at 0x754d8b511280>> to <bound method Account.account_number of <src.model.account.Account object at 0x754d8b510e30>>
+2026-04-19 16:33:30,686 INFO banking.transaction Created direct debit transaction 20.00 from <bound method Account.account_number of <src.model.account.Account object at 0x754d8b511280>> to <bound method Account.account_number of <src.model.account.Account object at 0x754d8b510e30>> on 2026-12-31
+2026-04-19 16:33:30,693 INFO banking.transaction Created transaction 10.00 from <bound method Account.account_number of <src.model.account.Account object at 0x754d8b511040>> to <bound method Account.account_number of <src.model.account.Account object at 0x754d8b511490>>
+2026-04-19 16:33:30,693 INFO banking.transaction Created external transaction 10.00 from <bound method Account.account_number of <src.model.account.Account object at 0x754d8b511040>> to <bound method Account.account_number of <src.model.account.Account object at 0x754d8b511490>> via branch City Branch
+2026-04-19 16:34:22,021 INFO banking.transaction Created transaction 30.00 from A201 to A202
+2026-04-19 16:34:22,022 INFO banking.transaction Withdrew 30.00 from account A201
+2026-04-19 16:34:22,022 INFO banking.transaction Deposited 30.00 to account A202
+2026-04-19 16:34:22,023 INFO banking.transaction Transaction recorded for transaction at 2026-04-19 16:34:22.021830
+2026-04-19 16:34:22,060 INFO banking.transaction Created transaction 30.00 from A001 to A002
+2026-04-19 16:34:22,060 INFO banking.transaction Withdrew 30.00 from account A001
+2026-04-19 16:34:22,060 INFO banking.transaction Deposited 30.00 to account A002
+2026-04-19 16:34:22,063 INFO banking.transaction Created transaction 50.00 from A003 to A003
+2026-04-19 16:34:22,063 WARNING banking.transaction Insufficient funds for account A003
+2026-04-19 16:34:22,066 INFO banking.transaction Created transaction 20.00 from A004 to A005
+2026-04-19 16:34:22,066 INFO banking.transaction Created direct debit transaction 20.00 from A004 to A005 on 2026-12-31
+2026-04-19 16:34:22,068 INFO banking.transaction Created transaction 10.00 from A006 to A007
+2026-04-19 16:34:22,069 INFO banking.transaction Created external transaction 10.00 from A006 to A007 via branch City Branch
+2026-04-19 16:36:00,032 INFO banking.transaction Created transaction 30.00 from A201 to A202
+2026-04-19 16:36:00,032 INFO banking.transaction Withdrew 30.00 from account A201
+2026-04-19 16:36:00,032 INFO banking.transaction Deposited 30.00 to account A202
+2026-04-19 16:36:00,032 INFO banking.transaction Transaction recorded for transaction at 2026-04-19 16:36:00.032258
+2026-04-19 16:36:00,067 INFO banking.transaction Created transaction 30.00 from A001 to A002
+2026-04-19 16:36:00,067 INFO banking.transaction Withdrew 30.00 from account A001
+2026-04-19 16:36:00,067 INFO banking.transaction Deposited 30.00 to account A002
+2026-04-19 16:36:00,069 INFO banking.transaction Created transaction 50.00 from A003 to A003
+2026-04-19 16:36:00,069 WARNING banking.transaction Insufficient funds for account A003
+2026-04-19 16:36:00,071 INFO banking.transaction Created transaction 20.00 from A004 to A005
+2026-04-19 16:36:00,073 INFO banking.transaction Created direct debit transaction 20.00 from A004 to A005 on 2026-12-31
+2026-04-19 16:36:00,076 INFO banking.transaction Created transaction 10.00 from A006 to A007
+2026-04-19 16:36:00,076 INFO banking.transaction Created external transaction 10.00 from A006 to A007 via branch City Branch
+2026-04-19 16:37:45,529 INFO banking.transaction Created transaction 30.00 from A201 to A202
+2026-04-19 16:37:45,529 INFO banking.transaction Withdrew 30.00 from account A201
+2026-04-19 16:37:45,529 INFO banking.transaction Deposited 30.00 to account A202
+2026-04-19 16:37:45,529 INFO banking.transaction Transaction recorded for transaction at 2026-04-19 16:37:45.529134
+2026-04-19 16:37:45,550 INFO banking.transaction Created transaction 30.00 from A001 to A002
+2026-04-19 16:37:45,550 INFO banking.transaction Withdrew 30.00 from account A001
+2026-04-19 16:37:45,550 INFO banking.transaction Deposited 30.00 to account A002
+2026-04-19 16:37:45,552 INFO banking.transaction Created transaction 50.00 from A003 to A003
+2026-04-19 16:37:45,552 WARNING banking.transaction Insufficient funds for account A003
+2026-04-19 16:37:45,554 INFO banking.transaction Created transaction 20.00 from A004 to A005
+2026-04-19 16:37:45,554 INFO banking.transaction Created direct debit transaction 20.00 from A004 to A005 on 2026-12-31
+2026-04-19 16:37:45,556 INFO banking.transaction Created transaction 10.00 from A006 to A007
+2026-04-19 16:37:45,556 INFO banking.transaction Created external transaction 10.00 from A006 to A007 via branch City Branch
