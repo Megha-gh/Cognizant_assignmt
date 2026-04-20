@@ -1,31 +1,17 @@
-import logging
-from datetime import date
-from typing import Optional
-
-from src.model.transaction import Transaction
-
-logger = logging.getLogger("banking.transaction")
-
-
+#direct debit class which inherits from transaction class
+from datetime import date, datetime
+from src.models.transaction import Transaction
 class DirectDebit(Transaction):
-    def __init__(
-        self,
-        amount: float,
-        sender,
-        receiver,
-        payment_date: Optional[date] = None,
-        time_stamp=None,
-    ):
-        super().__init__(amount, sender, receiver, time_stamp)
+    def __init__(self, id:int, amount:float, time_stamp:datetime, sender:str, receiver:str, description:str, payment_date:date):
+        super().__init__(id, amount, time_stamp, sender, receiver, description)
         self._payment_date = payment_date
-        logger.info(
-            "Created direct debit transaction %.2f from %s to %s on %s",
-            amount,
-            sender.account_number if sender else None,
-            receiver.account_number if receiver else None,
-            payment_date,
-        )
+   
 
     @property
-    def payment_date(self) -> Optional[date]:
+    def payment_date(self):
         return self._payment_date
+    @payment_date.setter
+    def payment_date(self, value):
+        self._payment_date = value
+
+    

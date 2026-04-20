@@ -1,24 +1,14 @@
-import logging
-from datetime import date
-
-from src.model.account import Account
-
-logger = logging.getLogger("banking.account")
-
-
+#create saving account class with attributes account number, account type, balance, interest rate
+from src.models.account import Account
 class SavingsAccount(Account):
-    def __init__(
-        self,
-        account_number: str,
-        owner_id: str,
-        open_date: date,
-        interest_rate: float,
-        running_totals: float = 0.0,
-    ):
-        super().__init__(account_number, owner_id, open_date, running_totals)
-        self._interest_rate = float(interest_rate)
-        logger.info("Created savings account %s with interest rate %s", account_number, interest_rate)
+    def __init__(self, account_number: int, running_total: float, date_of_opening, interest_rate: float):
+        super().__init__(account_number, running_total, date_of_opening)
+        self.__interest_rate = interest_rate
 
     @property
-    def interest_rate(self) -> float:
-        return self._interest_rate
+    def interest_rate(self):
+        return self.__interest_rate
+
+    @interest_rate.setter
+    def interest_rate(self, interest_rate):
+        self.__interest_rate = interest_rate

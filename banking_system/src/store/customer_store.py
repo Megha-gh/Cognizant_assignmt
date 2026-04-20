@@ -1,27 +1,18 @@
-import logging
-from typing import Dict, List, Optional
+#cutsomer store interface 
+from abc import ABC, abstractmethod
+class CustomerStore(ABC):
+    @abstractmethod
+    def add_customer(self, customer):
+        pass
 
-from src.model.customer import Customer
+    @abstractmethod
+    def get_customer(self, customer_id):
+        pass
 
-logger = logging.getLogger("banking.customer")
+    @abstractmethod
+    def update_customer(self, customer_id, customer):
+        pass
 
-
-class CustomerStore:
-    def __init__(self):
-        self._customers: Dict[str, Customer] = {}
-
-    def add_customer(self, customer: Customer) -> None:
-        self._customers[customer.account_number] = customer
-        logger.info("Customer %s added to store", customer.account_number)
-
-    def get_customer(self, account_number: str) -> Optional[Customer]:
-        return self._customers.get(account_number)
-
-    def remove_customer(self, account_number: str) -> Optional[Customer]:
-        customer = self._customers.pop(account_number, None)
-        if customer:
-            logger.info("Customer %s removed from store", account_number)
-        return customer
-
-    def list_customers(self) -> List[Customer]:
-        return list(self._customers.values())
+    @abstractmethod
+    def delete_customer(self, customer_id):
+        pass

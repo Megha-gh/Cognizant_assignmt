@@ -246,3 +246,28 @@
 2026-04-19 16:37:45,554 INFO banking.account Created account A005 for owner C005
 2026-04-19 16:37:45,556 INFO banking.account Created account A006 for owner C006
 2026-04-19 16:37:45,556 INFO banking.account Created account A007 for owner C007
+2026-04-20 06:52:18,199 INFO banking.account Created account A100 for owner C001
+2026-04-20 06:52:18,200 INFO banking.account Created savings account A100 with interest rate 1.5
+2026-04-20 06:52:18,200 INFO banking.account Account A100 added to store
+2026-04-20 06:52:18,219 INFO banking.account Created account A201 for owner C001
+2026-04-20 06:52:18,219 INFO banking.account Created current account A201 with overdraft limit 50.0
+2026-04-20 06:52:18,219 INFO banking.account Account A201 added to store
+2026-04-20 06:52:18,219 INFO banking.account Created account A202 for owner C001
+2026-04-20 06:52:18,219 INFO banking.account Created savings account A202 with interest rate 1.0
+2026-04-20 06:52:18,219 INFO banking.account Account A202 added to store
+2026-04-20 06:52:18,220 INFO banking.account Account A201 recorded transaction amount 30.00
+2026-04-20 06:52:18,220 INFO banking.account Account A202 recorded transaction amount 30.00
+2026-04-20 06:52:18,223 INFO banking.account Created account A301 for owner C001
+2026-04-20 06:52:18,223 INFO banking.account Created current account A301 with overdraft limit 50.0
+2026-04-20 06:52:18,223 INFO banking.account Account A301 added to store
+2026-04-20 06:52:18,226 INFO banking.account Created account A001 for owner C001
+2026-04-20 06:52:18,247 INFO banking.account Created account A001 for owner C001
+2026-04-20 06:52:18,248 INFO banking.account Created current account A001 with overdraft limit 100.0
+2026-04-20 06:52:18,248 INFO banking.account Created account A002 for owner C002
+2026-04-20 06:52:18,249 INFO banking.account Account A001 recorded transaction amount 30.00
+2026-04-20 06:52:18,249 INFO banking.account Account A002 recorded transaction amount 30.00
+2026-04-20 06:52:18,251 INFO banking.account Created account A003 for owner C003
+2026-04-20 06:52:18,253 INFO banking.account Created account A004 for owner C004
+2026-04-20 06:52:18,253 INFO banking.account Created account A005 for owner C005
+2026-04-20 06:52:18,255 INFO banking.account Created account A006 for owner C006
+2026-04-20 06:52:18,255 INFO banking.account Created account A007 for owner C007

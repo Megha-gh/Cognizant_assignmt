@@ -1,24 +1,14 @@
-import logging
-from datetime import date
-
-from src.model.account import Account
-
-logger = logging.getLogger("banking.account")
-
-
+#create current account class with attributes account number, account type, balance, overdraft limit
+from src.models.account import Account
 class CurrentAccount(Account):
-    def __init__(
-        self,
-        account_number: str,
-        owner_id: str,
-        open_date: date,
-        overdraft_limit: float,
-        running_totals: float = 0.0,
-    ):
-        super().__init__(account_number, owner_id, open_date, running_totals)
-        self._overdraft_limit = float(overdraft_limit)
-        logger.info("Created current account %s with overdraft limit %s", account_number, overdraft_limit)
+    def __init__(self, account_number: int, running_total: float, date_of_opening, overdraft_limit: float):
+        super().__init__(account_number, running_total, date_of_opening)
+        self.__overdraft_limit = overdraft_limit
 
     @property
-    def overdraft_limit(self) -> float:
-        return self._overdraft_limit
+    def overdraft_limit(self):
+        return self.__overdraft_limit
+
+    @overdraft_limit.setter
+    def overdraft_limit(self, overdraft_limit):
+        self.__overdraft_limit = overdraft_limit
